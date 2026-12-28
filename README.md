@@ -1,4 +1,5 @@
 # MANTIS: Maze-Solving Arduino Robot with Tiny Neural Net — Hardware
+(This readme prepared by Copilot)
 
 MANTIS is a hardware design project for an Arduino-based robot intended to navigate a maze, with a tiny neural network planned as part of its control system. This repository documents the robot-car electronics: the controller and motor connections, sensor interfaces, and supporting power circuitry.
 

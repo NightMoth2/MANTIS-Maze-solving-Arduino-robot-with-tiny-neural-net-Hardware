@@ -5,6 +5,12 @@ MANTIS is a hardware design project for an Arduino-based robot intended to navig
 
 The main robot-car schematic shows an Arduino Nano, an L293D motor driver, two DC drive motors, a servo, an HC-SR04 ultrasonic sensor, and TSSP58038 infrared receivers arranged for directional sensing. Supporting designs cover a current limiter for the robot and a selectable power-supply isolator intended to provide separate regulated supplies for the microcontroller and motors.
 
+Power supply isolator
+![Isolator](/PS_Isolator_01.jpg)
+
+Current limiter
+![Limiter](/RobotCar_01_CurrentLim.jpg)
+
 ## Repository contents
 
 - [`Robot car schematic.pdf`](Robot%20car%20schematic.pdf) — robot-car electronics schematic.
